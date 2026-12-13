@@ -22,22 +22,17 @@ ANEMOS AIRCRAFT — BRAND IDENTITY KIT, version 1.0 (October 2026)
 
 06_Wallpaper  Desktop and mobile wallpapers.
 
-Press_kit     ANY1 press kit: archive with logos and renders, current fact sheet PDF (Dec 2026 / G0 rev.).
-
 Do not redraw the logo or retype it in a font — always use the files from this kit.
 
-NOTES & ERRATA TO BRANDBOOK v1.0 (updated 02.12.2026):
+NOTES & ERRATA TO BRANDBOOK v1.0 (updated December 2026):
 1. Directory structure (page 30 of the brandbook): the repository uses English folder names
    00_Brandbook/, 01_Logo/, 02_Colors/, 03_Fonts/, 04_Graphics/, 05_Templates/,
-   06_Wallpaper/, Press_kit/ (replacing the Cyrillic names in the v1.0 layout).
+   06_Wallpaper/ (replacing the Cyrillic names in the v1.0 layout).
 2. Color token mapping (page 14 of the brandbook <-> anemos-tokens.css / .json):
    - "Mist" (#BFE6E4) is defined in CSS/JSON as --ice (dark theme #173A40);
    - "Deep" (#1F3A45) is split in CSS/JSON into --ink (body text) and --storm (dark panels);
    - The complete table of all 23 unique HEX codes for light and dark themes is compiled in 02_Colors/Colors.txt.
-3. Konya Kapsül co-branding (TEKNOFEST 2027) — CANCELLED (06.12.2026):
+3. Konya Kapsül co-branding — CANCELLED (06.12.2026):
    the team decided not to partner with Konya Kapsül Teknoloji Platformu;
    the name "Kapsül Anemos Aircraft" is not used — the standalone name
-   "Anemos Aircraft" is used everywhere (T3 KYS, PSR, video, livery, social media).
-4. Press kit (Press_kit/ANY1-fact-sheet.pdf): updated 02.12.2026 for the G0 design freeze
-   (C+ v3 / CAD v2 E0, B5 v3: 2.944 m / 0.589 m², 8.14/8.32 kg, Mission v2 without water drop,
-   TEKNOFEST 2027 Serbest Görev, fixed gear G, 12S3P ≥ 60 min / 12S4P ≥ 120 min).
+   "Anemos Aircraft" is used everywhere (official documents, video, livery, social media).

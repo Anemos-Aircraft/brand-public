@@ -1,6 +1,6 @@
-# Anemos Aircraft — Brand & Press Kit
+# Anemos Aircraft — Brand Kit
 
-Official public brand guidelines, logos, color palette, typography, templates, wallpapers, and press kit of **Anemos Aircraft** (Konya, Türkiye).
+Official public brand guidelines, logos, color palette, typography, templates, and wallpapers of **Anemos Aircraft** (Konya, Türkiye).
 
 - **Website:** [anemosaircraft.com](https://anemosaircraft.com)
 - **Press room:** [anemosaircraft.com/press](https://anemosaircraft.com/press/)
@@ -17,7 +17,6 @@ Official public brand guidelines, logos, color palette, typography, templates, w
 | [`04_Graphics/`](04_Graphics/) | Grain gradient backgrounds, streamlines, dot grid, and pressure-field color scale (`SVG`/`JPG`) |
 | [`05_Templates/`](05_Templates/) | Business card (`90×50 mm`, 2 mm bleed PDF), avatars (`1080×1080`), social cover (`1500×500`), and slide templates (`1920×1080`) |
 | [`06_Wallpaper/`](06_Wallpaper/) | Desktop and mobile wallpapers |
-| [`Press_kit/`](Press_kit/) | `ANY1-fact-sheet.pdf` (G0 configuration, Dec 2026) and `anemos-aircraft-presskit.zip` (logos + CAD renders) |
 
 Detailed errata and notes are included in [`README.txt`](README.txt).
 
@@ -40,4 +39,4 @@ Dark theme (*Night flight*): `#0C1517` (`--ground`), `#14232A` (`--surface`), `#
 - **Logos:** Use the provided vector (`SVG`/`PDF`) or raster (`PNG`) files as-is. Do not recolor, stretch, rotate, outline, redraw, or retype the logo. Keep clear space of at least the mark height around the logo.
 - **Name:** Always use **Anemos Aircraft** (standalone name).
 - **Fonts:** `Unbounded`, `Manrope`, `JetBrains Mono`, and `Doto` are open-source under the **SIL Open Font License 1.1**.
-- **Press kit:** For editorial and media coverage, please credit **Anemos Aircraft**.
+- **Media & Press:** For editorial use and media inquiries, credit **Anemos Aircraft** and visit [anemosaircraft.com/press](https://anemosaircraft.com/press/).
