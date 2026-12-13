@@ -2,23 +2,23 @@
   "name": "Anemos Aircraft",
   "version": 1,
   "color": {
-    "themes": [{"id": "light", "name": "Молочный шёлк"}, {"id": "dark", "name": "Ночной полёт"}],
+    "themes": [{"id": "light", "name": "Milk Silk"}, {"id": "dark", "name": "Night Flight"}],
     "tokens": [
-      {"name": "ground", "value": {"light": "#FFF8F0", "dark": "#0C1517"}, "usage": "Фон страницы и слайдов. Тёплый «Молочный шёлк» днём, «Ночной полёт» в тёмной теме."},
-      {"name": "surface", "value": {"light": "#F1EEE6", "dark": "#14232A"}, "usage": "Карточки, панели характеристик, подложки таблиц поверх ground."},
-      {"name": "ink", "value": {"light": "#1F3A45", "dark": "#F3EDE4"}, "usage": "Основной текст на ground и surface. Днём это «Глубина» — тёмная морская бирюза."},
-      {"name": "ink-muted", "value": {"light": "#536A72", "dark": "#97B0B4"}, "usage": "Подписи, единицы измерения, вторичный текст на ground и surface (≥4.5:1 в обеих темах)."},
-      {"name": "breeze", "value": {"light": "#0B7A85", "dark": "#4FC7C4"}, "usage": "«Бриз» — фирменный бирюзовый: знак, главная кнопка, акцентные заголовки, крупные плашки. Текстом — только на ground/surface."},
-      {"name": "on-breeze", "value": {"light": "#FFF8F0", "dark": "#0C1517"}, "usage": "Текст и знак поверх заливки breeze."},
-      {"name": "storm", "value": {"light": "#1F3A45", "dark": "#2A4A55"}, "usage": "«Глубина» — глубокие плашки, тёмные блоки обложек и инфографики. Текст на нём — on-storm."},
-      {"name": "on-storm", "value": {"light": "#FFF8F0", "dark": "#F3EDE4"}, "usage": "Текст и знак поверх заливки storm."},
-      {"name": "ice", "value": {"light": "#BFE6E4", "dark": "#173A40"}, "usage": "«Морская дымка» — светлые подложки, заливки графиков, фон зерновых градиентов. Текст на ней — ink."},
-      {"name": "fog", "value": {"light": "#A9BCBD", "dark": "#47595C"}, "usage": "Нейтральный «туман» неофутуризма: неактивные элементы, вторичные блоки, точки сетки. Не для текста."},
-      {"name": "garnet", "value": {"light": "#E8492A", "dark": "#FF6A4A"}, "usage": "«Гранат» — сигнальный огонь. Только малые доли: точка-огонь в логотипе, индикаторы, предупреждения. Не фон для текста."},
-      {"name": "garnet-ink", "value": {"light": "#B8361C", "dark": "#FF8A6E"}, "usage": "Гранатовый текст на ground/surface: предупреждения, отклонения от расчёта (≥4.5:1)."},
-      {"name": "matcha", "value": {"light": "#3F7A45", "dark": "#8CC48A"}, "usage": "Статус «в норме / подтверждено испытанием». Текстом на ground/surface; как точка-индикатор."},
-      {"name": "line", "value": {"light": "#DCD6CC", "dark": "#24363C"}, "usage": "Волосяные линии швейцарской сетки, разделители таблиц, рамки полей."},
-      {"name": "focus-ring", "value": "{breeze}", "usage": "Кольцо фокуса клавиатуры: 2px зазор цвета ground, затем 2px breeze."}
+      {"name": "ground", "value": {"light": "#FFF8F0", "dark": "#0C1517"}, "usage": "Page and slide background. Warm Milk Silk in light mode, Night Flight in dark mode."},
+      {"name": "surface", "value": {"light": "#F1EEE6", "dark": "#14232A"}, "usage": "Cards, specification panels, and table surfaces above ground."},
+      {"name": "ink", "value": {"light": "#1F3A45", "dark": "#F3EDE4"}, "usage": "Primary text on ground and surface. In light mode this is Deep — dark marine teal."},
+      {"name": "ink-muted", "value": {"light": "#536A72", "dark": "#97B0B4"}, "usage": "Captions, units, and secondary text on ground and surface (>=4.5:1 contrast in both themes)."},
+      {"name": "breeze", "value": {"light": "#0B7A85", "dark": "#4FC7C4"}, "usage": "Breeze — signature teal: mark, primary button, accent headings, large blocks. As text, use only on ground/surface."},
+      {"name": "on-breeze", "value": {"light": "#FFF8F0", "dark": "#0C1517"}, "usage": "Text and mark on top of breeze fill."},
+      {"name": "storm", "value": {"light": "#1F3A45", "dark": "#2A4A55"}, "usage": "Deep — dark panels, cover blocks, and infographic surfaces. Use on-storm for text."},
+      {"name": "on-storm", "value": {"light": "#FFF8F0", "dark": "#F3EDE4"}, "usage": "Text and mark on top of storm fill."},
+      {"name": "ice", "value": {"light": "#BFE6E4", "dark": "#173A40"}, "usage": "Mist — light-tint panels, chart fills, and grain gradient base. Use ink for text."},
+      {"name": "fog", "value": {"light": "#A9BCBD", "dark": "#47595C"}, "usage": "Neutral neofuturistic fog: inactive elements, secondary blocks, dot-grid points. Not for text."},
+      {"name": "garnet", "value": {"light": "#E8492A", "dark": "#FF6A4A"}, "usage": "Garnet — signal accent. Use sparingly: flame dot in logo, indicators, alerts. Never as text background."},
+      {"name": "garnet-ink", "value": {"light": "#B8361C", "dark": "#FF8A6E"}, "usage": "Garnet text on ground/surface: warnings and calculation deviations (>=4.5:1 contrast)."},
+      {"name": "matcha", "value": {"light": "#3F7A45", "dark": "#8CC48A"}, "usage": "Nominal / test-verified status. As text on ground/surface, or as an indicator dot."},
+      {"name": "line", "value": {"light": "#DCD6CC", "dark": "#24363C"}, "usage": "Swiss-grid hairline rules, table dividers, and field borders."},
+      {"name": "focus-ring", "value": "{breeze}", "usage": "Keyboard focus ring: 2px ground gap followed by 2px breeze outline."}
     ]
   },
   "type": {
@@ -49,19 +49,19 @@
     ]
   },
   "spacing": {"tokens": [
-    {"name": "space-1", "value": "4px", "usage": "Шаг сетки 4px; зазор между значением и единицей."},
-    {"name": "space-2", "value": "8px", "usage": "Внутри меток и тегов, шаг точечного паттерна."},
-    {"name": "space-3", "value": "12px", "usage": "Вертикальный отступ кнопок, строки таблиц."},
-    {"name": "space-4", "value": "16px", "usage": "Поля карточек, межколоночный гаттер на мобильных."},
-    {"name": "space-6", "value": "24px", "usage": "Гаттер 12-колоночной сетки, поля слайдов-карточек."},
-    {"name": "space-8", "value": "32px", "usage": "Между блоками внутри секции."},
-    {"name": "space-12", "value": "48px", "usage": "Поля постеров и слайдов."},
-    {"name": "space-16", "value": "64px", "usage": "Между секциями страницы."}
+    {"name": "space-1", "value": "4px", "usage": "4px grid step; gap between numeric value and unit."},
+    {"name": "space-2", "value": "8px", "usage": "Inside labels and tags, dot-pattern pitch."},
+    {"name": "space-3", "value": "12px", "usage": "Vertical button padding, table row spacing."},
+    {"name": "space-4", "value": "16px", "usage": "Card padding, mobile column gutter."},
+    {"name": "space-6", "value": "24px", "usage": "12-column grid gutter, slide-card margins."},
+    {"name": "space-8", "value": "32px", "usage": "Spacing between blocks inside a section."},
+    {"name": "space-12", "value": "48px", "usage": "Poster and slide outer margins."},
+    {"name": "space-16", "value": "64px", "usage": "Spacing between page sections."}
   ]},
   "radius": {"tokens": [
-    {"name": "radius-none", "value": "0px", "usage": "Плашки, блоки сетки, точки-пиксели. Бренд по умолчанию прямоугольный."},
-    {"name": "radius-sm", "value": "4px", "usage": "Поля ввода, теги, бортовой номер."},
-    {"name": "radius-md", "value": "8px", "usage": "Кнопки, карточки характеристик."},
-    {"name": "radius-pill", "value": "999px", "usage": "Только «стеклянные» капсулы на зерновых градиентах."}
+    {"name": "radius-none", "value": "0px", "usage": "Panels, grid blocks, pixel dots. The brand is rectangular by default."},
+    {"name": "radius-sm", "value": "4px", "usage": "Input fields, tags, tail number badge."},
+    {"name": "radius-md", "value": "8px", "usage": "Buttons, specification cards."},
+    {"name": "radius-pill", "value": "999px", "usage": "Glass pills on grain gradients only."}
   ]}
 }

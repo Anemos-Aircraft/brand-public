@@ -1,10 +1,11 @@
-ШРИФТЫ ANEMOS AIRCRAFT
+ANEMOS AIRCRAFT — TYPOGRAPHY
 
-Unbounded       — заголовки, обложки, крупные числа (500–600)
-Manrope         — основной текст и интерфейс (400–600)
-JetBrains Mono  — данные, единицы, подписи капслоком (500–600)
-Doto            — табло и бортовые номера (800), только латиница и цифры
+Unbounded       — headlines, covers, large numerals (500–600)
+Manrope         — body text and UI (400–600)
+JetBrains Mono  — data, units, uppercase labels (500–600)
+Doto            — telemetry readouts and tail numbers (800), Latin characters and digits only
 
-Все файлы — вариативные (.ttf с осью wght): установите их, и все начертания появятся сами.
-Лицензия SIL Open Font License 1.1 (файлы OFL рядом): шрифты можно свободно использовать,
-встраивать в документы и распространять вместе с проектом. Источник: github.com/google/fonts.
+All files are variable fonts (.ttf with wght axis): install them to unlock all weights.
+Licensed under the SIL Open Font License 1.1 (OFL files included alongside): the fonts
+may be freely used, embedded in documents, and redistributed with the project.
+Source: github.com/google/fonts.

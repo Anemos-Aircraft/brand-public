@@ -1,4 +1,4 @@
-/* Anemos Aircraft — цветовые и базовые токены. Светлая тема по умолчанию, тёмная — [data-theme="dark"]. */
+/* Anemos Aircraft — color and base design tokens. Light theme by default, dark theme via [data-theme="dark"]. */
 :root {
   --ground: #FFF8F0;
   --surface: #F1EEE6;
