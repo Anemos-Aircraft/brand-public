@@ -16,6 +16,7 @@
       {"name": "fog", "value": {"light": "#A9BCBD", "dark": "#47595C"}, "usage": "Neutral neofuturistic fog: inactive elements, secondary blocks, dot-grid points. Not for text."},
       {"name": "garnet", "value": {"light": "#E8492A", "dark": "#FF6A4A"}, "usage": "Garnet — signal accent. Use sparingly: flame dot in logo, indicators, alerts. Never as text background."},
       {"name": "garnet-ink", "value": {"light": "#B8361C", "dark": "#FF8A6E"}, "usage": "Garnet text on ground/surface: warnings and calculation deviations (>=4.5:1 contrast)."},
+      {"name": "folk-red", "value": {"light": "#B8231B", "dark": "#B8231B"}, "usage": "Folk red (brandbook v1.4): ornament only (medallions and borders), up to 15% of a layout, never next to the garnet dot. Never a background under text."},
       {"name": "matcha", "value": {"light": "#3F7A45", "dark": "#8CC48A"}, "usage": "Nominal / test-verified status. As text on ground/surface, or as an indicator dot."},
       {"name": "line", "value": {"light": "#DCD6CC", "dark": "#24363C"}, "usage": "Swiss-grid hairline rules, table dividers, and field borders."},
       {"name": "focus-ring", "value": "{breeze}", "usage": "Keyboard focus ring: 2px ground gap followed by 2px breeze outline."}
@@ -23,8 +24,8 @@
   },
   "type": {
     "families": {
-      "display": "\"Unbounded\", \"Manrope\", system-ui, sans-serif",
-      "text": "\"Manrope\", system-ui, sans-serif",
+      "display": "\"Unbounded\", \"Onest\", system-ui, sans-serif",
+      "text": "\"Onest\", system-ui, sans-serif",
       "mono": "\"JetBrains Mono\", ui-monospace, monospace",
       "dot": "\"Doto\", \"JetBrains Mono\", monospace"
     },

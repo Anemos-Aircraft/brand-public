@@ -1,9 +1,10 @@
-ANEMOS AIRCRAFT — TYPOGRAPHY
+ANEMOS AIRCRAFT — TYPOGRAPHY (brandbook v1.4)
 
 Unbounded       — headlines, covers, large numerals (500–600)
-Manrope         — body text and UI (400–600)
-JetBrains Mono  — data, units, uppercase labels (500–600)
-Doto            — telemetry readouts and tail numbers (800), Latin characters and digits only
+Onest           — all text, captions and UI (400–600). Captions in sentence case, no extra letter-spacing
+Doto            — telemetry readouts, tail numbers and large numerals (800), Latin characters and digits only
+Manrope         — only the AIRCRAFT descriptor in the logo (already outlined) and Greek words
+JetBrains Mono  — no longer used in new layouts; kept for v1.0 documents
 
 All files are variable fonts (.ttf with wght axis): install them to unlock all weights.
 Licensed under the SIL Open Font License 1.1 (OFL files included alongside): the fonts

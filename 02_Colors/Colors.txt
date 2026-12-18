@@ -1,4 +1,4 @@
-ANEMOS AIRCRAFT — COLOR PALETTE (23 unique HEX codes: light + dark themes)
+ANEMOS AIRCRAFT — COLOR PALETTE (24 unique HEX codes: light + dark themes)
 
 CMYK values are approximate conversions; verify with a print proof before production runs.
 Mapping between brandbook names (Brandbook v1.0, p. 14) and CSS/JSON tokens (anemos-tokens.css / anemos-tokens.json):
@@ -19,6 +19,7 @@ Line (--line)                             #DCD6CC   220, 214, 204   0 / 3 / 7 / 
 Ink muted (--ink-muted)                   #536A72   83, 106, 114    27 / 7 / 0 / 55
 Matcha (--matcha)                         #3F7A45   63, 122, 69     48 / 0 / 43 / 52
 Garnet ink (--garnet-ink)                 #B8361C   184, 54, 28     0 / 71 / 85 / 28
+Folk red (--folk-red)                     #B8231B   184, 35, 27     0 / 81 / 85 / 28
 
 DARK THEME ("Night Flight", [data-theme="dark"])
 Color (Brand Name / CSS Token)            HEX       RGB             CMYK≈
