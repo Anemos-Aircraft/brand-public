@@ -1,7 +1,8 @@
-ANEMOS AIRCRAFT — BRAND IDENTITY KIT, version 1.0 (October 2026)
+ANEMOS AIRCRAFT — BRAND IDENTITY KIT, version 1.4 (December 2026)
 
-00_Brandbook  Brandbook PDF (original v1.0 layout, Russian edition): concept, voice, mark construction,
-              logo, clear space, color, typography, grid, graphics, components, and usage examples.
+00_Brandbook  Brandbook v1.4 PDF in English, Turkish and Russian: idea, mark and logo, color,
+              typography, grid and graphics, ornament, composition, photo and video, components,
+              applications, common mistakes. It replaces v1.0.
 
 01_Logo       SVG — vector sources: mark, wordmark, horizontal lockup, aircraft lockup,
                     vertical lockup. Variants: color, reverse (for dark/teal backgrounds),

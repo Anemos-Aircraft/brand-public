@@ -10,7 +10,7 @@ Official public brand guidelines, logos, color palette, typography, templates, a
 
 | Folder | What's inside |
 |---|---|
-| [`00_Brandbook/`](00_Brandbook/) | Brandbook v1.4 (PDF) in English, Turkish and Russian: idea, mark and logo, colour, typography, grid and graphics, ornament, composition, stickers, photo and video, components, applications, common mistakes and brand files. It includes everything from v1.0, which is kept in [`archive/`](00_Brandbook/archive/) |
+| [`00_Brandbook/`](00_Brandbook/) | Brandbook v1.4 (PDF) in English, Turkish and Russian: idea, mark and logo, colour, typography, grid and graphics, ornament, composition, stickers, photo and video, components, applications, common mistakes and brand files. It includes everything from v1.0 and replaces it |
 | [`01_Logo/`](01_Logo/) | Mark, wordmark, horizontal/vertical/aircraft lockups in `SVG`, `PNG` (512–4000 px), `PDF` (print vector), and favicons (`16–1024 px`, `.ico`, `.svg`) |
 | [`02_Colors/`](02_Colors/) | Swatches for Adobe (`.ase`), GIMP/Inkscape/Krita (`.gpl`), CSS & JSON design tokens (`anemos-tokens.css`, `anemos-tokens.json`), and full HEX/RGB/CMYK table (`Colors.txt`) |
 | [`03_Fonts/`](03_Fonts/) | `Unbounded` (headlines), `Onest` (text), `Doto` (numerals) variable fonts, plus `Manrope` (logo descriptor only) and `JetBrains Mono` (v1.0 documents only), with SIL Open Font License 1.1 (`OFL_*.txt`) |
